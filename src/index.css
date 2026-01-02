@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: light --default, dark;
+}
+
+@plugin "daisyui/theme" {
+  name: "dark";
+  default: true;
+  --color-primary: #CAEB66;
+  --color-secondary: #062424;
+  --color-accent: #DADADA;
+  --color-base-100: #ffffff;
+  
+}
+a {
+  text-decoration: none;
+}
+
+.font-urbanist{
+  font-family: "Urbanist", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+}
+.para {
+  color: #606060 !important;
+  font-size: 16px !important;
+}
+.section-container {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 0.5rem;        /* mobile */
+}
+
+@media (min-width: 640px) {
+  .section-container {
+    padding: 0 1.5rem;    /* tablet */
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-container {
+    padding: 0 2rem;      /* desktop */
+  }
+}
+
+@media (min-width: 1440px) {
+  .section-container {
+    padding: 0 3rem;      /* large screens */
+  }
+}
